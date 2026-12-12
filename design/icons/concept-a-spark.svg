@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="t d">
+<title id="t">砺石 · 砺刃</title>
+<desc id="d">紫色圆角方形底，磨刀石上两把银色刀刃相向，中央金色火花。</desc>
+<defs>
+  <linearGradient id="bgA" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#4C1D95"/>
+    <stop offset="1" stop-color="#312E81"/>
+  </linearGradient>
+  <linearGradient id="bladeA" x1="0" y1="1" x2="1" y2="0">
+    <stop offset="0" stop-color="#C7D2FE"/>
+    <stop offset="0.55" stop-color="#F8FAFC"/>
+    <stop offset="1" stop-color="#818CF8"/>
+  </linearGradient>
+  <linearGradient id="stoneA" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#4B4577"/>
+    <stop offset="1" stop-color="#2E2A5E"/>
+  </linearGradient>
+  <radialGradient id="glowA" cx="50%" cy="60%" r="48%">
+    <stop offset="0" stop-color="#FBBF24" stop-opacity="0.28"/>
+    <stop offset="1" stop-color="#FBBF24" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" rx="112" fill="url(#bgA)"/>
+<circle cx="256" cy="300" r="170" fill="url(#glowA)"/>
+<path d="M140 152 L161 138 L266 320 L247 334 Z" fill="url(#bladeA)"/>
+<path d="M372 152 L351 138 L246 320 L265 334 Z" fill="url(#bladeA)"/>
+<path d="M140 152 L161 138 L266 320" fill="none" stroke="#EEF2FF" stroke-width="4" stroke-linecap="round"/>
+<path d="M372 152 L351 138 L246 320" fill="none" stroke="#EEF2FF" stroke-width="4" stroke-linecap="round"/>
+<path d="M132 332 H380 a20 20 0 0 1 20 20 v18 a20 20 0 0 1 -20 20 H132 a20 20 0 0 1 -20 -20 v-18 a20 20 0 0 1 20 -20 Z" fill="url(#stoneA)"/>
+<path d="M134 332 H378 a18 18 0 0 1 18 18 v4 H116 v-4 a18 18 0 0 1 18 -18 Z" fill="#D7D9F2"/>
+<rect x="116" y="354" width="280" height="16" rx="8" fill="#1E1B4B" opacity="0.35"/>
+<g fill="#FBBF24">
+  <path d="M256 280 L267 298 L256 316 L245 298 Z"/>
+</g>
+<g fill="#F59E0B">
+  <path d="M214 296 L222 309 L214 322 L206 309 Z"/>
+</g>
+<g fill="#FFD166">
+  <path d="M298 296 L306 309 L298 322 L290 309 Z"/>
+</g>
+<g fill="#FDE68A">
+  <path d="M232 262 L238 272 L232 282 L226 272 Z"/>
+  <path d="M280 262 L286 272 L280 282 L274 272 Z"/>
+</g>
+</svg>

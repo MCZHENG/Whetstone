@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="t d">
+<title id="t">砺石 · 磨砺</title>
+<desc id="d">紫色圆角方形底，石牌上刻白色 W 字样，交点一枚金色火花，外圈弧形轨道。</desc>
+<defs>
+  <linearGradient id="bgC" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#4C1D95"/>
+    <stop offset="1" stop-color="#312E81"/>
+  </linearGradient>
+</defs>
+<rect width="512" height="512" rx="112" fill="url(#bgC)"/>
+<circle cx="256" cy="256" r="190" fill="none" stroke="#A5B4FC" stroke-width="4" opacity="0.35"/>
+<circle cx="256" cy="256" r="190" fill="none" stroke="#FBBF24" stroke-width="6" stroke-linecap="round" stroke-dasharray="120 1074" transform="rotate(-90 256 256)" opacity="0.9"/>
+<rect x="116" y="116" width="280" height="280" rx="76" fill="#6366F1"/>
+<path d="M132 196 A76 76 0 0 1 208 120 H304 A76 76 0 0 1 380 196 V216 H132 Z" fill="#818CF8" opacity="0.55"/>
+<rect x="116" y="116" width="280" height="280" rx="76" fill="none" stroke="#C7D2FE" stroke-width="4" opacity="0.5"/>
+<path d="M168 188 L210 324 L256 236 L302 324 L344 188" fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M256 206 L265 228 L287 237 L265 246 L256 268 L247 246 L225 237 L247 228 Z" fill="#FBBF24"/>
+<g stroke="#C7D2FE" stroke-width="5" stroke-linecap="round" opacity="0.55">
+  <path d="M196 356 H228"/>
+  <path d="M240 356 H272"/>
+  <path d="M284 356 H316"/>
+</g>
+</svg>

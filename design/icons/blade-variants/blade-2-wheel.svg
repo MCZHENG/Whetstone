@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="t d">
+<title id="t">砺刃 · 磨石轮</title>
+<desc id="d">紫色底，圆形磨石轮与斜向刀刃相切，接触处飞出金色火花。</desc>
+<defs>
+  <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#4C1D95"/>
+    <stop offset="1" stop-color="#312E81"/>
+  </linearGradient>
+  <linearGradient id="blade2" x1="0" y1="1" x2="1" y2="0">
+    <stop offset="0" stop-color="#818CF8"/>
+    <stop offset="0.5" stop-color="#F8FAFC"/>
+    <stop offset="1" stop-color="#C7D2FE"/>
+  </linearGradient>
+  <radialGradient id="stone2" cx="42%" cy="36%" r="72%">
+    <stop offset="0" stop-color="#6B66A0"/>
+    <stop offset="1" stop-color="#2E2A5E"/>
+  </radialGradient>
+  <radialGradient id="glow2" cx="60%" cy="42%" r="46%">
+    <stop offset="0" stop-color="#FBBF24" stop-opacity="0.30"/>
+    <stop offset="1" stop-color="#FBBF24" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" rx="112" fill="url(#bg2)"/>
+<circle cx="300" cy="232" r="150" fill="url(#glow2)"/>
+<circle cx="210" cy="300" r="112" fill="url(#stone2)"/>
+<circle cx="210" cy="300" r="96" fill="none" stroke="#A5B4FC" stroke-width="6" opacity="0.5"/>
+<circle cx="210" cy="300" r="58" fill="none" stroke="#A5B4FC" stroke-width="4" opacity="0.35"/>
+<circle cx="210" cy="300" r="18" fill="#1E1B4B"/>
+<g stroke="#C7D2FE" stroke-width="5" stroke-linecap="round" opacity="0.35" transform="translate(210 300)">
+  <path d="M0 -100 V-74"/>
+  <path d="M0 -100 V-74" transform="rotate(45)"/>
+  <path d="M0 -100 V-74" transform="rotate(90)"/>
+  <path d="M0 -100 V-74" transform="rotate(135)"/>
+  <path d="M0 -100 V-74" transform="rotate(180)"/>
+  <path d="M0 -100 V-74" transform="rotate(225)"/>
+  <path d="M0 -100 V-74" transform="rotate(270)"/>
+  <path d="M0 -100 V-74" transform="rotate(315)"/>
+</g>
+<path d="M380 118 L398 136 L306 228 L288 210 Z" fill="url(#blade2)"/>
+<path d="M380 118 L398 136 L306 228" fill="none" stroke="#EEF2FF" stroke-width="4" stroke-linecap="round"/>
+<path d="M398 136 L288 210" fill="none" stroke="#6366F1" stroke-width="3" opacity="0.5"/>
+<path d="M300 204 L311 222 L300 240 L289 222 Z" fill="#FBBF24"/>
+<path d="M266 186 L274 199 L266 212 L258 199 Z" fill="#F59E0B"/>
+<path d="M334 184 L342 197 L334 210 L326 197 Z" fill="#FFD166"/>
+<path d="M300 164 L306 174 L300 184 L294 174 Z" fill="#FDE68A"/>
+</svg>

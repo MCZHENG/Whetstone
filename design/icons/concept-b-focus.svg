@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="t d">
+<title id="t">砺石 · 明眸</title>
+<desc id="d">紫色圆角方形底，眼睛轮廓包裹同心虹膜，瞳孔中一枚金色火花。</desc>
+<defs>
+  <linearGradient id="bgB" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#4C1D95"/>
+    <stop offset="1" stop-color="#312E81"/>
+  </linearGradient>
+</defs>
+<rect width="512" height="512" rx="112" fill="url(#bgB)"/>
+<path d="M140 168 C190 120 322 120 372 168" fill="none" stroke="#A5B4FC" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+<path d="M140 344 C190 392 322 392 372 344" fill="none" stroke="#A5B4FC" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+<path d="M88 256 C150 168 362 168 424 256 C362 344 150 344 88 256 Z" fill="#F5F3FF"/>
+<path d="M104 256 C162 186 350 186 408 256 C350 326 162 326 104 256 Z" fill="#E0E7FF"/>
+<circle cx="256" cy="256" r="82" fill="#4F46E5"/>
+<circle cx="256" cy="256" r="64" fill="#6366F1"/>
+<circle cx="256" cy="256" r="46" fill="#312E81"/>
+<path d="M234 210 A52 52 0 0 1 290 218 A46 46 0 0 0 226 252 A46 46 0 0 1 234 210 Z" fill="#C7D2FE" opacity="0.85"/>
+<circle cx="256" cy="256" r="26" fill="#1E1B4B"/>
+<path d="M256 228 L263 249 L284 256 L263 263 L256 284 L249 263 L228 256 L249 249 Z" fill="#FBBF24"/>
+<circle cx="164" cy="222" r="6" fill="#FDE68A"/>
+<circle cx="348" cy="290" r="5" fill="#FBBF24"/>
+</svg>

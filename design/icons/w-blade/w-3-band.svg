@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="t d">
+<title id="t">砺石 · 磨带 W</title>
+<desc id="d">紫色底，一条斜向磨石带横穿画面，两把刀刃在其上拼成 W，火花沿接触点飞出。</desc>
+<defs>
+  <linearGradient id="bgw3" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#4C1D95"/>
+    <stop offset="1" stop-color="#312E81"/>
+  </linearGradient>
+  <linearGradient id="bladew3" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#C7D2FE"/>
+    <stop offset="0.5" stop-color="#F8FAFC"/>
+    <stop offset="1" stop-color="#818CF8"/>
+  </linearGradient>
+  <linearGradient id="bandw3" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#56518A"/>
+    <stop offset="1" stop-color="#2E2A5E"/>
+  </linearGradient>
+  <radialGradient id="gloww3" cx="50%" cy="58%" r="46%">
+    <stop offset="0" stop-color="#FBBF24" stop-opacity="0.28"/>
+    <stop offset="1" stop-color="#FBBF24" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" rx="112" fill="url(#bgw3)"/>
+<circle cx="256" cy="284" r="160" fill="url(#gloww3)"/>
+<path d="M92 352 L404 272 L420 316 L108 396 Z" fill="url(#bandw3)"/>
+<path d="M92 352 L404 272 L410 289 L98 369 Z" fill="#D7D9F2"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M132 142 L190 306 L256 168" stroke="url(#bladew3)" stroke-width="32"/>
+  <path d="M132 142 L190 306 L256 168" stroke="#F8FAFC" stroke-width="7" opacity="0.85"/>
+  <path d="M256 168 L322 306 L380 142" stroke="url(#bladew3)" stroke-width="32"/>
+  <path d="M256 168 L322 306 L380 142" stroke="#F8FAFC" stroke-width="7" opacity="0.85"/>
+</g>
+<path d="M256 138 L265 160 L287 169 L265 178 L256 200 L247 178 L225 169 L247 160 Z" fill="#FBBF24"/>
+<path d="M184 286 L193 300 L184 314 L175 300 Z" fill="#F59E0B"/>
+<path d="M326 292 L335 306 L326 320 L317 306 Z" fill="#FFD166"/>
+<path d="M148 262 L154 272 L148 282 L142 272 Z" fill="#FDE68A"/>
+<path d="M366 258 L372 268 L366 278 L360 268 Z" fill="#FDE68A"/>
+</svg>

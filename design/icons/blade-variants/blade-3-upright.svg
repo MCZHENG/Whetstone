@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="t d">
+<title id="t">砺刃 · 刃锋向上</title>
+<desc id="d">紫色底，一把直立刀刃从磨刀石中升起，两侧迸出金色火花。</desc>
+<defs>
+  <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#4C1D95"/>
+    <stop offset="1" stop-color="#312E81"/>
+  </linearGradient>
+  <linearGradient id="blade3" x1="0" y1="1" x2="1" y2="0">
+    <stop offset="0" stop-color="#818CF8"/>
+    <stop offset="0.5" stop-color="#F8FAFC"/>
+    <stop offset="1" stop-color="#C7D2FE"/>
+  </linearGradient>
+  <linearGradient id="stone3" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#4B4577"/>
+    <stop offset="1" stop-color="#2E2A5E"/>
+  </linearGradient>
+  <radialGradient id="glow3" cx="50%" cy="64%" r="46%">
+    <stop offset="0" stop-color="#FBBF24" stop-opacity="0.28"/>
+    <stop offset="1" stop-color="#FBBF24" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" rx="112" fill="url(#bg3)"/>
+<circle cx="256" cy="324" r="150" fill="url(#glow3)"/>
+<path d="M256 104 L286 178 L274 344 L238 344 L226 178 Z" fill="url(#blade3)"/>
+<path d="M256 104 L226 178 L238 344" fill="none" stroke="#EEF2FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M256 104 L286 178 L274 344" fill="none" stroke="#818CF8" stroke-width="3" opacity="0.6" stroke-linejoin="round"/>
+<path d="M256 166 V318" fill="none" stroke="#C7D2FE" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+<rect x="120" y="340" width="272" height="56" rx="18" fill="url(#stone3)"/>
+<rect x="120" y="340" width="272" height="14" rx="7" fill="#D7D9F2"/>
+<path d="M188 300 L197 314 L188 328 L179 314 Z" fill="#FBBF24"/>
+<path d="M324 300 L333 314 L324 328 L315 314 Z" fill="#FBBF24"/>
+<path d="M162 268 L169 280 L162 292 L155 280 Z" fill="#F59E0B"/>
+<path d="M350 268 L357 280 L350 292 L343 280 Z" fill="#FFD166"/>
+<path d="M206 256 L212 266 L206 276 L200 266 Z" fill="#FDE68A"/>
+<path d="M306 256 L312 266 L306 276 L300 266 Z" fill="#FDE68A"/>
+</svg>
